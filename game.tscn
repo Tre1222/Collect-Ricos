@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://4wjg2qexgscn"]
+
+[ext_resource type="Script" uid="uid://c0t03ilirfpu2" path="res://Collect-Ricos/game.gd" id="1_htgad"]
+[ext_resource type="PackedScene" uid="uid://bsyvp6dxl38ed" path="res://Collect-Ricos/rico.tscn" id="2_cwne3"]
+[ext_resource type="Script" uid="uid://ba4kq2ps2cb28" path="res://Collect-Ricos/score.gd" id="3_ra7sr"]
+
+[node name="Game" type="Node2D" unique_id=2114457473]
+script = ExtResource("1_htgad")
+amount_of_ricos = 3
+rico_scene = ExtResource("2_cwne3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=955364258]
+
+[node name="Score" type="Label" parent="CanvasLayer" unique_id=1402278577]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("3_ra7sr")
