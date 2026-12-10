@@ -8,6 +8,7 @@ size = Vector2(128, 126)
 
 [node name="Rico" type="Area2D" unique_id=664278478]
 script = ExtResource("1_ii5fx")
+value = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=596462790]
 shape = SubResource("RectangleShape2D_bsieg")

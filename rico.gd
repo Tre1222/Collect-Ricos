@@ -6,9 +6,10 @@ func _process(delta: float) -> void:
 	pass
 
 func die():
+	PlayerData.score += value
 	self.queue_free()
 
 func _input_event(_viewport, event, _shape_idx):
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-		die()
-		print("clicked rico!")
+		print("clicked rico")
+		die()		
